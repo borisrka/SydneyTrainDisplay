@@ -34,3 +34,5 @@ loading succeeds.
 This does not claim Linux device, HDMI hardware, unattended startup, REST,
 journey-data, audio or timed phase-simulator validation. Those features are not
 implemented yet.
+
+After installing the standalone Git repository in the original project folder, the Qt Creator build and relocated smoke test also passed (2.96 seconds). The test explicitly checks window activation before delivering each key command.

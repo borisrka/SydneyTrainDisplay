@@ -127,3 +127,5 @@ The tagged checkpoints were reconstructed from the development session for publi
 **Screenshots:** Each step's PNG is in that step's commit; the final state has five view captures. The main README and screenshots/README.md link all of them.
 
 **Open questions / TODO(measure):** The linked post describes pause–scroll–pause, but this source still has continuous scrolling. LCD dimensions and exact layout remain provisional. JSON journeys and Linux device deployment are future work.
+
+**Publication final check:** The project builds from its original Qt Creator directory after becoming a standalone repository. The relocated smoke test passed; its key helper now checks window activation explicitly before delivering commands. No application behaviour changed in this final test refinement.

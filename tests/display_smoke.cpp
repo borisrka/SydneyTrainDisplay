@@ -71,7 +71,7 @@ int main(int argc, char **argv)
     };
     auto key = [&](Qt::Key keyCode) {
         window->requestActivate();
-        QTest::qWaitForWindowActive(window, 1000);
+        check(QTest::qWaitForWindowActive(window, 1000), "preview is active before key press");
         QTest::keyClick(window, keyCode);
         QTest::qWait(80);
     };
