@@ -6,7 +6,7 @@ find_package(Qt6 6.10 REQUIRED COMPONENTS Quick)
 qt_standard_project_setup(REQUIRES 6.10)
 include(GNUInstallDirs)
 
-qt_add_executable(appSydneyTrainDisplay main.cpp ScreenshotSaver.h)
+qt_add_executable(appSydneyTrainDisplay main.cpp ScreenshotSaver.h Clock.h)
 
 # Development paths follow this checkout, not a machine-specific home directory.
 set(NEW_FRANK_FONT_FILE "" CACHE FILEPATH "Optional local licensed font; never bundled")
@@ -29,11 +29,11 @@ install(TARGETS appSydneyTrainDisplay BUNDLE DESTINATION . LIBRARY DESTINATION $
 include(CTest)
 if(BUILD_TESTING)
     find_package(Qt6 REQUIRED COMPONENTS Test)
-    qt_add_executable(display_smoke tests/display_smoke.cpp ScreenshotSaver.h)
+    qt_add_executable(display_smoke tests/display_smoke.cpp ScreenshotSaver.h Clock.h)
     target_include_directories(display_smoke PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
     target_link_libraries(display_smoke PRIVATE Qt6::Quick Qt6::Test)
     target_compile_definitions(display_smoke PRIVATE
-        CHECKPOINT_INDEX=3
+        CHECKPOINT_INDEX=4
         TEST_SOURCE_DIRECTORY="${CMAKE_CURRENT_SOURCE_DIR}"
         SCREENSHOT_DIRECTORY="${CMAKE_CURRENT_SOURCE_DIR}/screenshots"
     )

@@ -6,7 +6,7 @@ ApplicationWindow {
     // TODO(measure): replace the provisional logical LCD canvas dimensions.
     readonly property size canvasSize: Qt.size(1920, 320)
     readonly property size previewSize: Qt.size(1194, 199)
-    readonly property string screenshotFilename: "step-03.png"
+    readonly property string screenshotFilename: "step-04.png"
     readonly property real referenceOpacity: 0.5
     property bool referenceVisible: false
     readonly property string currentStationName: "Edgecliff"
@@ -168,7 +168,7 @@ ApplicationWindow {
             width: layout.rightContentWidth * layout.clockFraction
             height: layout.headerHeight
             objectName: "clockText"
-            text: "Time now 10:05"
+            text: "Time now " + displayClock.timeText
             color: layout.headerTextColour
             font.family: layout.fontFamily
             font.pixelSize: layout.headerFontSize

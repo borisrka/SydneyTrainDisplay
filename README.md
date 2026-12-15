@@ -1,6 +1,6 @@
-# Sydney Train Display — step-03
+# Sydney Train Display — step-04
 
-Replace boxes with static text and line markers.
+Bind Time now to a C++ system-clock property.
 
 This runnable checkpoint was reconstructed from the development notes and then
 verified for publication. It is not a recovered original historical commit.
@@ -22,12 +22,12 @@ On Linux run build/appSydneyTrainDisplay.
 
 ## This step
 
-Static text, T4 strips and markers; the clock remains 10:05.
+Time now matches the computer and changes at a minute boundary.
 
-S saves the window to screenshots/step-03.png.
+S saves the window to screenshots/step-04.png.
 R toggles the half-transparent reference photo.
 
-![Static next-stop screen](screenshots/step-03.png)
+![Live local clock](screenshots/step-04.png)
 
 ## Context
 
