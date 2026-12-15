@@ -33,3 +33,19 @@ The tagged checkpoints were reconstructed from the development session for publi
 **Validation:** This checkpoint is reconstructed for publication and is built and exercised before it is committed. Screenshots are captured from that version using the bundled free font (from step-03 onward).
 
 **Open questions / TODO(measure):** LCD canvas size, exact layout proportions and header colour remain provisional. The 59 × 10 cm estimate and 96 × 16 count describe the older LED sign, not the LCD.
+
+## step-02 — Grey-box layout
+
+**Goal:** Establish next-stop regions before adding text.
+
+**What changed:** Strip, headers, name area, divider and three rows.
+
+**Why:** Proportions derive from the canvas so the layout is independent of its aspect ratio.
+
+**How to verify:** Open CMakeLists.txt in Qt Creator, configure a Qt 6.10+ desktop kit, build with Cmd+B and run with Cmd+R. Grey regions with no text or markers. Press S to capture the current window. R toggles the reference from step-01 onward.
+
+**Screenshots:** screenshots/step-02.png.
+
+**Validation:** This checkpoint is reconstructed for publication and is built and exercised before it is committed. Screenshots are captured from that version using the bundled free font (from step-03 onward).
+
+**Open questions / TODO(measure):** LCD canvas size, exact layout proportions and header colour remain provisional. The 59 × 10 cm estimate and 96 × 16 count describe the older LED sign, not the LCD.

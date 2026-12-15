@@ -1,6 +1,6 @@
-# Sydney Train Display — step-01
+# Sydney Train Display — step-02
 
-Toggle a half-transparent field reference with R.
+Establish next-stop regions before adding text.
 
 This runnable checkpoint was reconstructed from the development notes and then
 verified for publication. It is not a recovered original historical commit.
@@ -22,12 +22,12 @@ On Linux run build/appSydneyTrainDisplay.
 
 ## This step
 
-R shows and hides the reference; capture with it visible.
+Grey regions with no text or markers.
 
-S saves the window to screenshots/step-01.png.
+S saves the window to screenshots/step-02.png.
 R toggles the half-transparent reference photo.
 
-![Reference overlay](screenshots/step-01.png)
+![Grey-box layout](screenshots/step-02.png)
 
 ## Context
 
