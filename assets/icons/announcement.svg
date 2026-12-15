@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Vector recreation from Boris's display reference; blue is provisional. -->
+  <rect x="2" y="2" width="96" height="96" rx="4" fill="#00A9E0"/>
+  <path d="M18 14 H41 L39 25 L44 33 L43 39 L53 48 L45 51 L46 57 L42 59 L45 64 L39 69 L38 81 Q34 88 24 84 L17 78 Z" fill="white"/>
+  <g fill="none" stroke="white" stroke-width="3" stroke-linecap="round">
+    <path d="M59 44 Q70 56 59 69"/>
+    <path d="M67 38 Q84 56 67 75"/>
+    <path d="M75 32 Q98 56 75 81"/>
+  </g>
+</svg>

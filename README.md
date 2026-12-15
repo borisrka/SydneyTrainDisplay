@@ -1,6 +1,6 @@
-# Sydney Train Display — step-04a
+# Sydney Train Display — step-05
 
-Move the right-hand station names and dots upward repeatedly.
+Select the five display views manually from the keyboard.
 
 This runnable checkpoint was reconstructed from the development notes and then
 verified for publication. It is not a recovered original historical commit.
@@ -22,12 +22,20 @@ On Linux run build/appSydneyTrainDisplay.
 
 ## This step
 
-The three placeholder stations scroll while the left name stays fixed.
+1 next stop; 2 Exit for; 3 arrival; 4 announcement; 5 unavailable; Esc restores the last normal view.
 
-S saves the window to screenshots/step-04a.png.
+S saves the window to screenshots/step-05-1.png.
 R toggles the half-transparent reference photo.
 
-![Continuous station scroll](screenshots/step-04a.png)
+![Arrival and manual display states](screenshots/step-05-1.png)
+
+![Arrival and manual display states](screenshots/step-05-2.png)
+
+![Arrival and manual display states](screenshots/step-05.png)
+
+![Arrival and manual display states](screenshots/step-05-4.png)
+
+![Arrival and manual display states](screenshots/step-05-5.png)
 
 ## Context
 

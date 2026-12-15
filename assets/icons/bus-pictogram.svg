@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Vector recreation from Boris's display reference; blue is provisional. -->
+  <g stroke="#00A9E0" stroke-width="6" stroke-linejoin="round">
+    <path d="M21 70 V23 Q21 12 50 12 Q79 12 79 23 V70 Q79 78 71 78 H29 Q21 78 21 70 Z" fill="white"/>
+    <path d="M26 24 H74 V55 H26 Z" fill="white"/>
+    <path d="M13 30 V46 M87 30 V46" fill="none" stroke-linecap="round"/>
+  </g>
+  <g fill="#00A9E0">
+    <rect x="23" y="75" width="12" height="14" rx="4"/>
+    <rect x="65" y="75" width="12" height="14" rx="4"/>
+    <circle cx="32" cy="66" r="4"/>
+    <circle cx="68" cy="66" r="4"/>
+  </g>
+</svg>
