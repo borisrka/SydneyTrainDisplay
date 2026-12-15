@@ -6,7 +6,7 @@ ApplicationWindow {
     // TODO(measure): replace the provisional logical LCD canvas dimensions.
     readonly property size canvasSize: Qt.size(1920, 320)
     readonly property size previewSize: Qt.size(1194, 199)
-    readonly property string screenshotFilename: "step-04.png"
+    readonly property string screenshotFilename: "step-04a.png"
     readonly property real referenceOpacity: 0.5
     property bool referenceVisible: false
     readonly property string currentStationName: "Edgecliff"
@@ -178,40 +178,69 @@ ApplicationWindow {
             verticalAlignment: Text.AlignVCenter
         }
 
-        Repeater {
-            model: window.stoppingStations
+        Item {
+            id: stoppingViewport
+            objectName: "stoppingViewport"
+            // Include the dots' left edges inside the clipped viewport.
+            x: layout.dividerX - layout.dotDiameter / 2
+            y: layout.headerHeight
+            width: canvas.width - x
+            height: layout.bodyHeight
+            clip: true
+
             Item {
-                required property int index
-                required property string modelData
-                x: layout.dividerX
-                y: layout.headerHeight + index * layout.rowHeight
-                width: canvas.width - x
-                height: layout.rowHeight
-                Rectangle {
-                    width: layout.dotDiameter
-                    height: width
-                    radius: width / 2
-                    x: layout.dividerWidth + (layout.smallStripWidth - width) / 2
-                    anchors.verticalCenter: parent.verticalCenter
-                    color: "white"
-                    border.color: layout.lineColour
-                    border.width: layout.markerBorder
+                id: scrollingRows
+                objectName: "scrollingRows"
+                width: parent.width
+                height: stoppingStations.length * layout.rowHeight
+
+                NumberAnimation on y {
+                    objectName: "stationScroll"
+                    from: 0
+                    to: -scrollingRows.height
+                    duration: stoppingStations.length * layout.scrollMsPerRow
+                    loops: Animation.Infinite
+                    paused: !stoppingViewport.visible
+                    easing.type: Easing.Linear
                 }
-                Text {
-                    x: layout.rightContentX - layout.dividerX
-                    width: layout.rightContentWidth
-                    height: parent.height
-                    text: modelData
-                    color: layout.textColour
-                    font.family: layout.fontFamily
-                    font.pixelSize: layout.rowFontSize
-                    minimumPixelSize: layout.minimumFontSize
-                    fontSizeMode: Text.Fit
-                    verticalAlignment: Text.AlignVCenter
+
+                // Extra rows repeat the start, hiding the animation's reset.
+                Repeater {
+                    model: stoppingStations.length + layout.rowCount
+                    Item {
+                        required property int index
+                        x: layout.dotDiameter / 2
+                        y: index * layout.rowHeight
+                        width: canvas.width - layout.dividerX
+                        height: layout.rowHeight
+
+                        Rectangle {
+                            width: layout.dotDiameter
+                            height: width
+                            radius: width / 2
+                            x: layout.dividerWidth + (layout.smallStripWidth - width) / 2
+                            anchors.verticalCenter: parent.verticalCenter
+                            color: "white"
+                            border.color: layout.lineColour
+                            border.width: layout.markerBorder
+                        }
+
+                        Text {
+                            x: layout.rightContentX - layout.dividerX
+                            width: layout.rightContentWidth
+                            height: parent.height
+                            text: stoppingStations[index % stoppingStations.length]
+                            color: layout.textColour
+                            font.family: layout.fontFamily
+                            font.pixelSize: layout.rowFontSize
+                            minimumPixelSize: layout.minimumFontSize
+                            fontSizeMode: Text.Fit
+                            verticalAlignment: Text.AlignVCenter
+                        }
+                    }
                 }
             }
         }
-
 
 
         Image {

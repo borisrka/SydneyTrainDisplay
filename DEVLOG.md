@@ -81,3 +81,19 @@ The tagged checkpoints were reconstructed from the development session for publi
 **Validation:** This checkpoint is reconstructed for publication and is built and exercised before it is committed. Screenshots are captured from that version using the bundled free font (from step-03 onward).
 
 **Open questions / TODO(measure):** LCD canvas size, exact layout proportions and header colour remain provisional. The 59 × 10 cm estimate and 96 × 16 count describe the older LED sign, not the LCD.
+
+## step-04a — Continuous station scroll
+
+**Goal:** Move the right-hand station names and dots upward repeatedly.
+
+**What changed:** Clipped row viewport, linear NumberAnimation and repeated rows.
+
+**Why:** Clipping protects the header; repeated content conceals the loop reset.
+
+**How to verify:** Open CMakeLists.txt in Qt Creator, configure a Qt 6.10+ desktop kit, build with Cmd+B and run with Cmd+R. The three placeholder stations scroll while the left name stays fixed. Press S to capture the current window. R toggles the reference from step-01 onward.
+
+**Screenshots:** screenshots/step-04a.png.
+
+**Validation:** This checkpoint is reconstructed for publication and is built and exercised before it is committed. Screenshots are captured from that version using the bundled free font (from step-03 onward).
+
+**Open questions / TODO(measure):** LCD canvas size, exact layout proportions and header colour remain provisional. The 59 × 10 cm estimate and 96 × 16 count describe the older LED sign, not the LCD.

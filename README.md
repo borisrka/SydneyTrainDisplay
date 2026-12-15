@@ -1,6 +1,6 @@
-# Sydney Train Display — step-04
+# Sydney Train Display — step-04a
 
-Bind Time now to a C++ system-clock property.
+Move the right-hand station names and dots upward repeatedly.
 
 This runnable checkpoint was reconstructed from the development notes and then
 verified for publication. It is not a recovered original historical commit.
@@ -22,12 +22,12 @@ On Linux run build/appSydneyTrainDisplay.
 
 ## This step
 
-Time now matches the computer and changes at a minute boundary.
+The three placeholder stations scroll while the left name stays fixed.
 
-S saves the window to screenshots/step-04.png.
+S saves the window to screenshots/step-04a.png.
 R toggles the half-transparent reference photo.
 
-![Live local clock](screenshots/step-04.png)
+![Continuous station scroll](screenshots/step-04a.png)
 
 ## Context
 
