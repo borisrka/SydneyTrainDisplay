@@ -49,3 +49,19 @@ The tagged checkpoints were reconstructed from the development session for publi
 **Validation:** This checkpoint is reconstructed for publication and is built and exercised before it is committed. Screenshots are captured from that version using the bundled free font (from step-03 onward).
 
 **Open questions / TODO(measure):** LCD canvas size, exact layout proportions and header colour remain provisional. The 59 × 10 cm estimate and 96 × 16 count describe the older LED sign, not the LCD.
+
+## step-03 — Static next-stop screen
+
+**Goal:** Replace boxes with static text and line markers.
+
+**What changed:** Static Edgecliff content, three stations, 10:05 clock, confirmed T4 line colour, free font and optional local font loading.
+
+**Why:** Text.Fit protects long names; one font-family binding and named layout values keep adjustments local.
+
+**How to verify:** Open CMakeLists.txt in Qt Creator, configure a Qt 6.10+ desktop kit, build with Cmd+B and run with Cmd+R. Static text, T4 strips and markers; the clock remains 10:05. Press S to capture the current window. R toggles the reference from step-01 onward.
+
+**Screenshots:** screenshots/step-03.png.
+
+**Validation:** This checkpoint is reconstructed for publication and is built and exercised before it is committed. Screenshots are captured from that version using the bundled free font (from step-03 onward).
+
+**Open questions / TODO(measure):** LCD canvas size, exact layout proportions and header colour remain provisional. The 59 × 10 cm estimate and 96 × 16 count describe the older LED sign, not the LCD.

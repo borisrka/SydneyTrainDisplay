@@ -18,6 +18,8 @@ target_compile_definitions(appSydneyTrainDisplay PRIVATE
 qt_add_qml_module(appSydneyTrainDisplay
     URI SydneyTrainDisplay
     QML_FILES Main.qml
+    RESOURCES
+        fonts/DejaVuSans.ttf
 )
 set_target_properties(appSydneyTrainDisplay PROPERTIES MACOSX_BUNDLE TRUE WIN32_EXECUTABLE TRUE)
 target_link_libraries(appSydneyTrainDisplay PRIVATE Qt6::Quick)
@@ -31,7 +33,7 @@ if(BUILD_TESTING)
     target_include_directories(display_smoke PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
     target_link_libraries(display_smoke PRIVATE Qt6::Quick Qt6::Test)
     target_compile_definitions(display_smoke PRIVATE
-        CHECKPOINT_INDEX=2
+        CHECKPOINT_INDEX=3
         TEST_SOURCE_DIRECTORY="${CMAKE_CURRENT_SOURCE_DIR}"
         SCREENSHOT_DIRECTORY="${CMAKE_CURRENT_SOURCE_DIR}/screenshots"
     )

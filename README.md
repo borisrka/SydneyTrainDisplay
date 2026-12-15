@@ -1,6 +1,6 @@
-# Sydney Train Display — step-02
+# Sydney Train Display — step-03
 
-Establish next-stop regions before adding text.
+Replace boxes with static text and line markers.
 
 This runnable checkpoint was reconstructed from the development notes and then
 verified for publication. It is not a recovered original historical commit.
@@ -22,12 +22,12 @@ On Linux run build/appSydneyTrainDisplay.
 
 ## This step
 
-Grey regions with no text or markers.
+Static text, T4 strips and markers; the clock remains 10:05.
 
-S saves the window to screenshots/step-02.png.
+S saves the window to screenshots/step-03.png.
 R toggles the half-transparent reference photo.
 
-![Grey-box layout](screenshots/step-02.png)
+![Static next-stop screen](screenshots/step-03.png)
 
 ## Context
 
@@ -36,6 +36,8 @@ R toggles the half-transparent reference photo.
 The logical canvas is provisional 1920 × 320. The older LED measurement does
 not establish the LCD dimensions. The planned 1920 × 480 hardware is future work.
 Personal project; not affiliated with Transport for NSW.
+
+DejaVu Sans is bundled with its licence. New Frank is not included. To use a locally licensed file, set NEW_FRANK_FONT_FILE in your local CMake configuration.
 
 ## Check this version
 
