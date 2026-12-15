@@ -1,0 +1,19 @@
+# Development log
+
+The tagged checkpoints were reconstructed from the development session for publication; commit dates are publication dates, not backdated session history.
+
+## step-00 — Canvas
+
+**Goal:** Scale a white logical canvas uniformly inside a black window.
+
+**What changed:** Canvas, preview dimensions and the S screenshot command.
+
+**Why:** Bindings update scale automatically; centred anchors keep leftover space balanced.
+
+**How to verify:** Open CMakeLists.txt in Qt Creator, configure a Qt 6.10+ desktop kit, build with Cmd+B and run with Cmd+R. A blank white preview. Press S to capture the current window. R toggles the reference from step-01 onward.
+
+**Screenshots:** screenshots/step-00.png.
+
+**Validation:** This checkpoint is reconstructed for publication and is built and exercised before it is committed. Screenshots are captured from that version using the bundled free font (from step-03 onward).
+
+**Open questions / TODO(measure):** LCD canvas size, exact layout proportions and header colour remain provisional. The 59 × 10 cm estimate and 96 × 16 count describe the older LED sign, not the LCD.
