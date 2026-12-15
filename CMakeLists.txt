@@ -31,7 +31,7 @@ if(BUILD_TESTING)
     target_include_directories(display_smoke PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
     target_link_libraries(display_smoke PRIVATE Qt6::Quick Qt6::Test)
     target_compile_definitions(display_smoke PRIVATE
-        CHECKPOINT_INDEX=0
+        CHECKPOINT_INDEX=1
         TEST_SOURCE_DIRECTORY="${CMAKE_CURRENT_SOURCE_DIR}"
         SCREENSHOT_DIRECTORY="${CMAKE_CURRENT_SOURCE_DIR}/screenshots"
     )

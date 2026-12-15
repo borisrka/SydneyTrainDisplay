@@ -17,3 +17,19 @@ The tagged checkpoints were reconstructed from the development session for publi
 **Validation:** This checkpoint is reconstructed for publication and is built and exercised before it is committed. Screenshots are captured from that version using the bundled free font (from step-03 onward).
 
 **Open questions / TODO(measure):** LCD canvas size, exact layout proportions and header colour remain provisional. The 59 × 10 cm estimate and 96 × 16 count describe the older LED sign, not the LCD.
+
+## step-01 — Reference overlay
+
+**Goal:** Toggle a half-transparent field reference with R.
+
+**What changed:** External reference JPEG and R visibility toggle.
+
+**Why:** A child Image inherits canvas scaling; opacity lets the layout show through.
+
+**How to verify:** Open CMakeLists.txt in Qt Creator, configure a Qt 6.10+ desktop kit, build with Cmd+B and run with Cmd+R. R shows and hides the reference; capture with it visible. Press S to capture the current window. R toggles the reference from step-01 onward.
+
+**Screenshots:** screenshots/step-01.png.
+
+**Validation:** This checkpoint is reconstructed for publication and is built and exercised before it is committed. Screenshots are captured from that version using the bundled free font (from step-03 onward).
+
+**Open questions / TODO(measure):** LCD canvas size, exact layout proportions and header colour remain provisional. The 59 × 10 cm estimate and 96 × 16 count describe the older LED sign, not the LCD.

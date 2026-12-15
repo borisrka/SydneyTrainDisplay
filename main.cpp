@@ -10,6 +10,7 @@ int main(int argc, char *argv[])
     ScreenshotSaver screenshotSaver;
     QQmlApplicationEngine engine;
     engine.rootContext()->setContextProperty("screenshotSaver", &screenshotSaver);
+    engine.rootContext()->setContextProperty("referencePhotoUrl", QUrl::fromLocalFile(QStringLiteral(REFERENCE_PHOTO)));
     QObject::connect(&engine, &QQmlApplicationEngine::objectCreationFailed, &app,
                      [] { QCoreApplication::exit(-1); }, Qt::QueuedConnection);
     engine.loadFromModule("SydneyTrainDisplay", "Main");

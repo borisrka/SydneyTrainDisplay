@@ -1,6 +1,6 @@
-# Sydney Train Display — step-00
+# Sydney Train Display — step-01
 
-Scale a white logical canvas uniformly inside a black window.
+Toggle a half-transparent field reference with R.
 
 This runnable checkpoint was reconstructed from the development notes and then
 verified for publication. It is not a recovered original historical commit.
@@ -22,11 +22,12 @@ On Linux run build/appSydneyTrainDisplay.
 
 ## This step
 
-A blank white preview.
+R shows and hides the reference; capture with it visible.
 
-S saves the window to screenshots/step-00.png.
+S saves the window to screenshots/step-01.png.
+R toggles the half-transparent reference photo.
 
-![Canvas](screenshots/step-00.png)
+![Reference overlay](screenshots/step-01.png)
 
 ## Context
 
