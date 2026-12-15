@@ -113,3 +113,17 @@ The tagged checkpoints were reconstructed from the development session for publi
 **Validation:** This checkpoint is reconstructed for publication and is built and exercised before it is committed. Screenshots are captured from that version using the bundled free font (from step-03 onward).
 
 **Open questions / TODO(measure):** LCD canvas size, exact layout proportions and header colour remain provisional. The 59 × 10 cm estimate and 96 × 16 count describe the older LED sign, not the LCD.
+
+## Publication — Runnable Git history and the LinkedIn story
+
+**Goal:** Publish the work with runnable earlier steps and screenshots attached to their commits.
+
+**What changed:** Reconstructed and verified seven learning checkpoints, added a reusable real-screen smoke check, and separated ScreenshotSaver into a header so the test uses the real helper. Added tags, screenshot gallery, build instructions, artwork/font credits, a story collage and a short Mac demo. The README links to the published LinkedIn post.
+
+**Why:** The earlier work had no real commits. Reconstructing explicitly labelled checkpoints makes it possible to study each increment without pretending the original session was committed. Dates were not backdated. A free bundled font makes public checkouts reproducible without distributing New Frank.
+
+**How to verify:** Open CMakeLists.txt in Qt Creator, select the Qt 6.10+ desktop kit, Cmd+B then Cmd+R. Or build with CMake and run CTest. Switch to a step tag and use a separate build directory to run an earlier version.
+
+**Screenshots:** Each step's PNG is in that step's commit; the final state has five view captures. The main README and screenshots/README.md link all of them.
+
+**Open questions / TODO(measure):** The linked post describes pause–scroll–pause, but this source still has continuous scrolling. LCD dimensions and exact layout remain provisional. JSON journeys and Linux device deployment are future work.
